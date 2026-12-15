@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskTrack - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <div class="login-card">
+    <div class="logo">✓</div>
+    <h1>TaskTrack</h1>
+    <p class="subtitle">Your tasks, your progress, your success.</p>
+
+    <form id="loginForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter username" required>
+
+      <label for="password">Password</label>
+      <div class="password-box">
+        <input type="password" id="password" placeholder="Enter password" required>
+        <button type="button" id="togglePassword" class="show-btn">Show</button>
+      </div>
+
+      <button type="submit" class="pink-btn login-btn">Log In</button>
+    </form>
+
+    <p class="login-note">Stay organized. Get things done. 💗</p>
+  </div>
+
+  <div class="modal-overlay" id="confirmModal">
+    <div class="modal">
+      <h2>Confirmation 💗</h2>
+      <p id="confirmMessage">Do you want to continue?</p>
+      <div class="modal-actions">
+        <button id="cancelBtn" class="cancel-btn">Cancel</button>
+        <button id="okBtn" class="pink-btn">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

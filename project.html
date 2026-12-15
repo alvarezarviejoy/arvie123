@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskTrack Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo-small">✓</span>
+      <h1>TaskTrack</h1>
+    </div>
+    <button id="logoutBtn" class="logout-btn">Log Out</button>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <h2 id="welcomeUser">Welcome!</h2>
+      <p>Organize your day and accomplish your goals. 💗</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>Total Tasks</span>
+        <h2 id="totalTasks">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>Completed</span>
+        <h2 id="completedTasks">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>Pending</span>
+        <h2 id="pendingTasks">0</h2>
+      </div>
+    </section>
+
+    <section class="task-panel">
+      <h2>My Tasks</h2>
+
+      <form id="taskForm" class="task-form">
+        <input type="text" id="taskInput" placeholder="What do you need to do?" required>
+        <input type="date" id="taskDate">
+        <button type="submit" class="pink-btn">+ Add Task</button>
+      </form>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyMessage" class="empty-message">No tasks yet. Add your first task! 🌷</p>
+    </section>
+
+    <section class="task-panel">
+      <h2>Recently Deleted 🗑️</h2>
+      <p class="deleted-subtitle">Restore tasks or permanently delete them.</p>
+      <ul id="deletedList" class="task-list"></ul>
+      <p id="deletedEmpty" class="empty-message">No deleted tasks.</p>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="confirmModal">
+    <div class="modal">
+      <h2>Confirmation 💗</h2>
+      <p id="confirmMessage">Do you want to continue?</p>
+      <div class="modal-actions">
+        <button id="cancelBtn" class="cancel-btn">Cancel</button>
+        <button id="okBtn" class="pink-btn">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
